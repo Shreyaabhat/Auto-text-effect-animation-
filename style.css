@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Readex+Pro:wght@160..700&family=Righteous&display=swap');
+
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background-color: black ;
+    color: chartreuse;
+    font-family: "Dancing Script", cursive;
+    
+}
+
