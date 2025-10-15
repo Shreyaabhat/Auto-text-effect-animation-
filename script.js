@@ -23,5 +23,6 @@ if(careersIndex ==careers.length){
     careersIndex=0;
 }
 
-setTimeout(updateText, 300);
+setTimeout(updateText, 400);
 }
+
